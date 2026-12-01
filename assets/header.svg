@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
   <title id="t">정현진, Data Platform Engineer</title>
-  <desc id="d">Kafka에서 Iceberg로 적재한 데이터를 StarRocks와 Query Lab으로 분석하고, Kubeflow와 KServe로 모델을 학습하고 서빙한다. 추천 요청, 응답, 클릭 이벤트는 다시 Kafka로 들어간다.</desc>
+  <desc id="d">Kafka에서 Iceberg로 적재한 데이터를 StarRocks와 Query Lab으로 분석하고, Kubeflow와 KServe로 모델을 학습하고 서빙한다. 이벤트 로그는 다시 Kafka로 들어간다.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -45,7 +45,7 @@
   <path id="p4" class="e" stroke="#38bdf8" d="M818 80 H854" marker-end="url(#ad)"/>
   <path id="p5" class="e" stroke="#a78bfa" d="M818 180 H854" marker-end="url(#am)"/>
   <path id="p6" class="e" stroke="#64748b" stroke-dasharray="4 5" d="M908 199 V222 H482 V151" marker-end="url(#ag)"/>
-  <text x="695" y="246" text-anchor="middle" class="sans lb">추천 요청, 응답, 클릭 이벤트</text>
+  <text x="695" y="246" text-anchor="middle" class="sans lb">이벤트 로그</text>
 
   <!-- 흐르는 점 -->
   <circle r="3.2" fill="#7dd3fc"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
