@@ -7,7 +7,6 @@
 - 🏢 NHN Cloud 클라우드 AI팀에서 데이터 및 AI 분석 SaaS(NHN Cloud Foundry)를 만들고 있습니다
 - 🛠️ 데이터 적재 및 분석 플랫폼과 추천 모델 학습 및 서빙 시스템의 백엔드를 설계하고 운영합니다
 - 💬 주로 다루는 기술: Kafka, Iceberg, Spark, StarRocks, Kubeflow, KServe
-- 📕 포트폴리오: [데이터 플랫폼 포트폴리오](https://galvanized-minute-09a.notion.site/4263266f8e918094b618c6225da4f6c6)
 <br/>
 
 ## 🎨 My Skill Set
