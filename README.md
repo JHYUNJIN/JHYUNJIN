@@ -59,7 +59,3 @@
 
 <br/>
 
-### 📂 Portfolio & Projects
-- [📕 데이터 플랫폼 포트폴리오](https://galvanized-minute-09a.notion.site/4263266f8e918094b618c6225da4f6c6): NHN Cloud Foundry의 적재 파이프라인, 분석 플랫폼, 추천 학습과 서빙 구조, 장애 원인 추적
-- [🎫 예매 시스템 서버 구축 및 최적화](https://galvanized-minute-09a.notion.site/2453266f8e9180a2b5f2d226e8aa2c8c) ([GitHub](https://github.com/JHYUNJIN/hhplus-concert)): Redis 대기열, 락 조합으로 좌석 예약 동시성 해결, Kafka 이벤트로 예약과 결제 분리
-- [☸️ K8s 트래픽 대응 및 모니터링 아키텍처 구현](https://galvanized-minute-09a.notion.site/K8s-24d3266f8e9180b9bf56f1dd07d9a682): EKS에 Prometheus와 Grafana 모니터링 구축, HPA와 Cluster Autoscaler로 오토스케일링
