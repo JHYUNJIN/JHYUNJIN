@@ -55,6 +55,7 @@
 |Company|Period|Project|URL|
 |---|---|---|---|
 |NHN Cloud|2025.09 ~|데이터 및 AI 분석 SaaS의 데이터 적재 및 분석 플랫폼, 추천 모델 학습 및 서빙 시스템 백엔드 개발과 운영<br/>• 추천 로그 적재 및 분석 파이프라인 구축<br/>• 분석 플랫폼 개발 및 운영<br/>• 추천 시스템 구축<br/>• 모델 무중단 배포 및 A/B Test 구현<br/>• 추천 서비스 성능 개선 및 장애 대응|[☁️ NHN Cloud Foundry 소개](https://docs.nhncloud.com/ko/Machine%20Learning/NHN%20Cloud%20Foundry/ko/overview/)|
+|항해플러스<br/>(개인 프로젝트)|2025.02 ~ 2025.07|Kafka 이벤트 기반 대용량 트래픽 대응 콘서트 예매 시스템 서버 구축 및 최적화<br/>• Redis 대기열로 서버 과부하 방지<br/>• 분산 락, 낙관적 락, 비관적 락을 상황에 맞게 조합해 좌석 예약 동시성 문제 해결<br/>• Kafka 이벤트로 예약과 결제 흐름을 비동기로 분리<br/>• k6 부하 테스트와 VisualVM으로 병목 분석|[🎫 GitHub 저장소](https://github.com/JHYUNJIN/hhplus-concert)|
 |포도소프트|2024.07 ~ 2025.04|블록체인 거래 플랫폼 백엔드 개발 (Nest.js, PostgreSQL)<br/>거래, 정산, 통계 기능 개발||
 
 <br/>
